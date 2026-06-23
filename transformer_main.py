@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 import math
-import torch.nn.Functional as F
+import torch.nn.functional as F
 
 def get_device():
     return torch.device('cuda') if torch.cuda.is_available() else torch.device('cpu')
